@@ -1,0 +1,54 @@
+{
+  "dishes": [
+    {
+      "name": "Pesto pasta",
+      "allergens": [
+        "milk",
+        "tree nut"
+      ],
+      "station": "pasta",
+      "label": true
+    },
+    {
+      "name": "Shrimp risotto",
+      "allergens": [
+        "crustacean",
+        "milk"
+      ],
+      "station": "saute",
+      "label": true
+    },
+    {
+      "name": "Peanut slaw",
+      "allergens": [
+        "peanut",
+        "soy"
+      ],
+      "station": "cold",
+      "label": false
+    },
+    {
+      "name": "Garden salad",
+      "allergens": [],
+      "station": "cold",
+      "label": true
+    },
+    {
+      "name": "Wheat bread",
+      "allergens": [
+        "wheat"
+      ],
+      "station": "bakery",
+      "label": true
+    },
+    {
+      "name": "Egg fried rice",
+      "allergens": [
+        "egg",
+        "soy"
+      ],
+      "station": "saute",
+      "label": true
+    }
+  ]
+}
